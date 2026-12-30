@@ -1,0 +1,25 @@
+{
+  "dataset_type": "synthetic_demo_data",
+  "target_column": "annual_salary_inr",
+  "target_unit": "INR per year",
+  "input_columns": [
+    "experience",
+    "job_role"
+  ],
+  "supported_job_roles": [
+    "Software Engineer",
+    "Data Analyst",
+    "Data Scientist",
+    "Web Developer",
+    "DevOps Engineer",
+    "UI UX Designer",
+    "QA Engineer",
+    "Cloud Engineer"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "test_rows": 160,
+  "mae_inr": 81367.09539711304,
+  "r2_score": 0.9506720859523741,
+  "warning": "Metrics are from synthetic demonstration data, not real-world salary evidence."
+}
