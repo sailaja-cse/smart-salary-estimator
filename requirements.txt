@@ -1,0 +1,6 @@
+
+gradio>=6.0
+pandas
+matplotlib
+joblib
+scikit-learn==1.8.0
